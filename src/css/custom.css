@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap');
+
+:root {
+  --ifm-font-family-base: 'Noto Sans SC', 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  --ifm-heading-font-family: 'Space Grotesk', 'Noto Sans SC', 'Helvetica Neue', Arial, sans-serif;
+  --ifm-color-primary: #ff6b2c;
+  --ifm-color-primary-dark: #e55c1f;
+  --ifm-color-primary-darker: #c44d1a;
+  --ifm-color-primary-darkest: #9c3d14;
+  --ifm-color-primary-light: #ff864f;
+  --ifm-color-primary-lighter: #ffa272;
+  --ifm-color-primary-lightest: #ffb892;
+  --ifm-code-font-size: 92%;
+  --ifm-line-height-base: 1.6;
+  --page-surface: #f8f7f4;
+  --card-surface: #ffffff;
+  --muted-text: #4a5568;
+  --shadow-soft: 0 20px 70px rgba(15, 23, 42, 0.12);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #ff8c55;
+  --ifm-color-primary-dark: #e0703b;
+  --ifm-color-primary-darker: #c65f32;
+  --ifm-color-primary-darkest: #a04c28;
+  --ifm-color-primary-light: #ff9f73;
+  --ifm-color-primary-lighter: #ffb18f;
+  --ifm-color-primary-lightest: #ffc5b0;
+  --page-surface: #0d111b;
+  --card-surface: #111827;
+  --muted-text: #cbd5e1;
+  --shadow-soft: 0 24px 90px rgba(0, 0, 0, 0.35);
+}
+
+body {
+  font-family: var(--ifm-font-family-base);
+  background:
+    radial-gradient(120% 120% at 8% 10%, rgba(255, 107, 44, 0.07), transparent 40%),
+    radial-gradient(80% 80% at 90% 5%, rgba(16, 185, 129, 0.08), transparent 35%),
+    var(--page-surface);
+  color: #0b1021;
+}
+
+[data-theme='dark'] body {
+  background:
+    radial-gradient(100% 100% at 15% 15%, rgba(255, 140, 85, 0.14), transparent 40%),
+    radial-gradient(90% 90% at 80% 0%, rgba(37, 99, 235, 0.12), transparent 35%),
+    var(--page-surface);
+  color: #e5e7eb;
+}
+
+.navbar {
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 10px 60px rgba(15, 23, 42, 0.1);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+[data-theme='dark'] .navbar {
+  background: rgba(17, 24, 39, 0.82);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.navbar__title {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.footer {
+  background: #0b1021;
+}
+
+.hero--primary {
+  background: transparent;
+}
+
+a {
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.card {
+  box-shadow: var(--shadow-soft);
+}
+
+blockquote {
+  border-left: 4px solid var(--ifm-color-primary);
+  background: rgba(255, 107, 44, 0.08);
+}
+
+[data-theme='dark'] blockquote {
+  background: rgba(255, 140, 85, 0.12);
+}
+
+code {
+  border-radius: 10px;
+}

@@ -1,0 +1,20 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="paint0_linear" x1="20" y1="12" x2="102" y2="104" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF7A3D"/>
+      <stop offset="1" stop-color="#FFB892"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear" x1="36" y1="64" x2="92" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="104" height="104" rx="24" fill="url(#paint0_linear)"/>
+  <path d="M36 50h56c3.3 0 6 2.7 6 6v6c0 9.94-8.06 18-18 18H48c-9.94 0-18-8.06-18-18v-6c0-3.3 2.7-6 6-6Z" fill="#0B1021" opacity=".12"/>
+  <path d="M36 46h56c1.1 0 2 .9 2 2v14c0 11-9 20-20 20H50c-11 0-20-9-20-20V48c0-1.1.9-2 2-2Z" fill="#0B1021" opacity=".08"/>
+  <rect x="30" y="44" width="64" height="36" rx="10" fill="#0B1021" opacity=".16"/>
+  <path d="M30 58h64v2c0 11.05-8.95 20-20 20H50c-11.05 0-20-8.95-20-20v-2Z" fill="url(#paint1_linear)"/>
+  <path d="M52 38h20" stroke="#0B1021" stroke-width="4" stroke-linecap="round"/>
+  <path d="M44 42v-8c0-2.21 1.79-4 4-4h24c2.21 0 4 1.79 4 4v8" stroke="#0B1021" stroke-width="4" stroke-linecap="round"/>
+  <path d="M36 52v-6c0-1.1.9-2 2-2h64c1.1 0 2 .9 2 2v6" stroke="#0B1021" stroke-width="4" stroke-linecap="round"/>
+</svg>
