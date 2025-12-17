@@ -2,6 +2,7 @@ import React from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
+import Head from '@docusaurus/Head';
 
 import styles from './index.module.css';
 
@@ -52,8 +53,40 @@ const sopSteps = [
 ];
 
 export default function Home(): React.ReactElement {
+  const siteUrl = 'https://docs.cook.ninthfeast.com';
+  const pageTitle = '做饭指南 - 把厨房变成你的实验室';
+  const pageDescription = '做饭指南｜一站式的烹饪知识库，覆盖基础、技法、食材、菜谱、营养与安全。从零开始学做饭，30天养成烹饪好习惯，适合厨房新手和想提升烹饪技能的人群。';
+
+  const structuredData = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: '做饭指南',
+    url: siteUrl,
+    description: pageDescription,
+    author: {
+      '@type': 'Person',
+      name: 'lhqs',
+      email: 'lhqs.gu@gmail.com',
+    },
+    inLanguage: 'zh-CN',
+    keywords: '做饭指南,烹饪教程,厨房新手,家常菜,学做饭,烹饪技巧,食谱大全,中餐教程,30天学做饭',
+  };
+
   return (
-    <Layout description="做饭指南｜一站式的烹饪知识库，覆盖基础、技法、食材、菜谱、营养与安全，配套批量化上线 SOP。">
+    <Layout
+      title={pageTitle}
+      description={pageDescription}
+    >
+      <Head>
+        <meta name="keywords" content="做饭指南,烹饪教程,厨房新手,家常菜,学做饭,烹饪技巧,食谱大全,中餐教程,30天学做饭,营养搭配,食品安全" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content={pageTitle} />
+        <meta property="og:description" content={pageDescription} />
+        <meta property="og:url" content={siteUrl} />
+        <meta property="og:locale" content="zh_CN" />
+        <link rel="canonical" href={siteUrl} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(structuredData)}} />
+      </Head>
       <div className={styles.page}>
         <section className={styles.hero}>
           <div className={styles.heroGlow} />

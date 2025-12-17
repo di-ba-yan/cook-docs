@@ -1,5 +1,5 @@
 .page {
-  padding: 2rem 0 4rem;
+  padding: 2rem 1.25rem 2rem;
 }
 
 .hero {
@@ -12,6 +12,7 @@
   color: #f8fafc;
   border: 1px solid rgba(255, 255, 255, 0.06);
   box-shadow: 0 24px 90px rgba(0, 0, 0, 0.35);
+  width: min(1200px, 100%);
 }
 
 .heroGlow {
@@ -174,7 +175,7 @@
 .section {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 1rem 1.25rem 0;
+  padding: 1rem 0 0;
 }
 
 .sectionHeader {
@@ -303,7 +304,7 @@
 @media screen and (max-width: 996px) {
   .hero {
     padding: 2.4rem 1.4rem;
-    margin: 2rem 1rem;
+    margin: 2rem auto;
   }
 
   .heroInner {
@@ -311,6 +312,6 @@
   }
 
   .section {
-    padding: 1rem 1rem 0;
+    padding: 1rem 0 0;
   }
 }

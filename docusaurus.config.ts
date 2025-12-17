@@ -6,7 +6,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
   title: '做饭指南',
-  tagline: '把厨房变成你的实验室',
+  tagline: '把厨房变成你的实验室 - 从零开始学做饭，30天养成烹饪好习惯',
   favicon: 'img/favicon.svg',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -15,10 +15,35 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://cook-guide.example.com',
+  url: 'https://docs.cook.ninthfeast.com',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
+
+  // SEO metadata
+  headTags: [
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'keywords',
+        content: '做饭指南,烹饪教程,厨房新手,家常菜,学做饭,烹饪技巧,食谱大全,中餐教程,30天学做饭',
+      },
+    },
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'author',
+        content: 'lhqs',
+      },
+    },
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'contact',
+        content: 'lhqs.gu@gmail.com',
+      },
+    },
+  ],
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
@@ -47,6 +72,13 @@ const config: Config = {
         theme: {
           customCss: './src/css/custom.css',
         },
+        sitemap: {
+          lastmod: 'date',
+          changefreq: 'weekly',
+          priority: 0.5,
+          ignorePatterns: ['/tags/**'],
+          filename: 'sitemap.xml',
+        },
       } satisfies Preset.Options,
     ],
   ],
@@ -54,6 +86,18 @@ const config: Config = {
   themeConfig: {
     // Replace with your project's social card
     image: 'img/docusaurus-social-card.jpg',
+    metadata: [
+      {name: 'description', content: '做饭指南 - 从零开始学做饭的完整教程，包含30天厨房新手养成计划、基础烹饪知识、家常菜食谱大全。适合厨房新手和想提升烹饪技能的人群。'},
+      {name: 'og:title', content: '做饭指南 - 把厨房变成你的实验室'},
+      {name: 'og:description', content: '从零开始学做饭，30天养成烹饪好习惯。提供完整的烹饪教程、厨房技巧和家常菜食谱。'},
+      {name: 'og:type', content: 'website'},
+      {name: 'og:url', content: 'https://docs.cook.ninthfeast.com'},
+      {name: 'og:image', content: 'https://docs.cook.ninthfeast.com/img/docusaurus-social-card.jpg'},
+      {name: 'twitter:card', content: 'summary_large_image'},
+      {name: 'twitter:title', content: '做饭指南 - 把厨房变成你的实验室'},
+      {name: 'twitter:description', content: '从零开始学做饭，30天养成烹饪好习惯'},
+      {name: 'twitter:image', content: 'https://docs.cook.ninthfeast.com/img/docusaurus-social-card.jpg'},
+    ],
     colorMode: {
       defaultMode: 'light',
       respectPrefersColorScheme: true,
@@ -80,12 +124,7 @@ const config: Config = {
           to: '/docs/批量上线SOP',
           label: '批量上线SOP',
           position: 'left',
-        },
-        {
-          href: 'https://docusaurus.io/',
-          label: 'Powered by Docusaurus',
-          position: 'right',
-        },
+        }
       ],
     },
     footer: {
@@ -119,7 +158,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `© ${new Date().getFullYear()} 做饭指南 · Crafted with Docusaurus`,
+      copyright: `© ${new Date().getFullYear()} 做饭指南`,
     },
     prism: {
       theme: prismThemes.github,
